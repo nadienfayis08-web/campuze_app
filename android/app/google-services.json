@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "825777605623",
+    "project_id": "campuze-fc42f",
+    "storage_bucket": "campuze-fc42f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825777605623:android:512a5e8d1acd56f6d77cf2",
+        "android_client_info": {
+          "package_name": "com.example.campuze_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgcDzuOlnRBiZHT5L3BDmnq4JxPoqcXbg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
